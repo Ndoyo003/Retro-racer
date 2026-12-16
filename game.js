@@ -692,6 +692,7 @@ function startGame() {
     gameSpeed = 180 * currentCar().speed * currentTrack().speed;
     elements.garage.hidden = true;
     elements.race.hidden = false;
+    document.body.classList.add("racing");
     elements.pauseBtn.hidden = false;
     elements.restartBtn.hidden = true;
     elements.pauseBtn.textContent = "PAUSE";
@@ -721,6 +722,7 @@ function returnToGarage() {
     keys.right = false;
     elements.race.hidden = true;
     elements.garage.hidden = false;
+    document.body.classList.remove("racing");
     renderGarage();
 }
 

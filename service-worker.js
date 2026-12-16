@@ -1,6 +1,6 @@
 "use strict";
 
-const CACHE_NAME = "retro-racer-v3";
+const CACHE_NAME = "retro-racer-v4";
 const APP_SHELL = [
     "./",
     "./index.html",

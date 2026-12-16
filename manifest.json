@@ -1,0 +1,19 @@
+{
+  "name": "Retro Racer",
+  "short_name": "Retro Racer",
+  "description": "Arcade racing, unlockable cars, tracks, and missions.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#101820",
+  "theme_color": "#101820",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='36' fill='%23101820'/%3E%3Cpath d='M52 142V68l15-11 11-27h36l13 27 13 11v74l-13 12H65z' fill='%23e8433e' stroke='%23fff' stroke-width='5'/%3E%3Cpath d='M81 42h30l11 26H70z' fill='%23a9e3f2'/%3E%3Cpath d='M72 91h48v24H72z' fill='%2324313a'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

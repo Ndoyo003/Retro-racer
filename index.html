@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#101820">
+    <meta name="description" content="Choose a car, race through retro environments, and complete missions in Retro Racer.">
+    <title>Retro Racer</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="game-container">
+        <header class="game-header">
+            <p class="eyebrow">ARCADE RACING</p>
+            <h1>RETRO RACER</h1>
+            <p class="tagline">Pick your ride. Own the road.</p>
+        </header>
+
+        <section id="garage" class="garage" aria-labelledby="garageTitle">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">YOUR GARAGE</p>
+                    <h2 id="garageTitle">Choose your car</h2>
+                </div>
+                <span id="levelBadge" class="level-badge">LEVEL 1</span>
+            </div>
+
+            <div id="carOptions" class="car-options" aria-label="Available cars"></div>
+
+            <div class="garage-lower">
+                <section class="choice-panel" aria-labelledby="trackTitle">
+                    <div class="section-heading compact">
+                        <div>
+                            <p class="eyebrow">RACE DESTINATION</p>
+                            <h2 id="trackTitle">Select a track</h2>
+                        </div>
+                    </div>
+                    <div id="trackOptions" class="track-options"></div>
+                </section>
+
+                <section class="choice-panel mission-panel" aria-labelledby="missionTitle">
+                    <p class="eyebrow">TODAY'S CHALLENGE</p>
+                    <h2 id="missionTitle">Mission</h2>
+                    <div id="missionOptions" class="mission-options"></div>
+                </section>
+            </div>
+
+            <button id="garagePlayBtn" class="primary-button">START RACE <span aria-hidden="true">→</span></button>
+            <p id="garageNotice" class="garage-notice" aria-live="polite"></p>
+            <div class="garage-record">
+                <span>BEST SCORE <strong id="garageHighScore">0000</strong></span>
+                <span>MISSIONS <strong id="missionCount">0 / 3</strong></span>
+            </div>
+        </section>
+
+        <section id="race" class="race" hidden aria-label="Race">
+            <div class="game-hud">
+                <div class="hud-item"><span>SCORE</span><strong id="score">0000</strong></div>
+                <div class="hud-item"><span>SPEED</span><strong id="speed">0 KM/H</strong></div>
+                <div class="hud-item"><span>LEVEL</span><strong id="raceLevel">1</strong></div>
+                <div class="hud-item"><span>BEST</span><strong id="highScore">0000</strong></div>
+            </div>
+
+            <div class="game-screen">
+                <canvas id="gameCanvas" width="360" height="600" aria-label="Retro Racer game canvas"></canvas>
+                <div id="effectBadges" class="effect-badges" aria-live="polite"></div>
+                <div class="race-message" aria-live="polite">
+                    <span id="gameStatus">RACE READY</span>
+                    <span id="raceMissionProgress"></span>
+                </div>
+            </div>
+
+            <div class="powerup-hud">
+                <div class="nitro-meter">
+                    <div class="meter-label"><span>NITRO</span><strong id="nitroPercent">0%</strong></div>
+                    <div class="meter-track"><span id="nitroFill"></span></div>
+                </div>
+                <button id="nitroBtn" class="nitro-button" type="button" aria-label="Use nitro boost" disabled>NITRO</button>
+            </div>
+
+            <div class="game-controls" aria-label="Steering controls">
+                <button id="leftBtn" type="button" aria-label="Steer left">◀</button>
+                <button id="rightBtn" type="button" aria-label="Steer right">▶</button>
+            </div>
+
+            <div class="menu-controls">
+                <button id="pauseBtn" type="button">PAUSE</button>
+                <button id="restartBtn" type="button">RESTART RACE</button>
+                <button id="garageBtn" type="button">BACK TO GARAGE</button>
+            </div>
+        </section>
+
+        <footer class="game-footer">
+            <p>ARROW KEYS / A D TO STEER <span aria-hidden="true">·</span> SPACE TO BOOST</p>
+        </footer>
+    </main>
+    <script src="game.js" defer></script>
+</body>
+</html>
